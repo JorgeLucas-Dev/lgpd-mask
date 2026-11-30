@@ -1,0 +1,4 @@
+/lgpdmask
+*.test
+*.out
+testdata/fuzz/
